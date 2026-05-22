@@ -1,0 +1,10 @@
+[
+  {
+    "id": "custom_upload",
+    "name_zh": "自定义上传",
+    "name_en": "Custom Upload",
+    "file": "",
+    "duration": 10,
+    "prompt": "A photorealistic full-body person performs the reference dance naturally and smoothly. Preserve the person's identity, body shape, face, clothing, and hairstyle from the input photo. Keep facial expression relaxed and natural, realistic lighting, stable body proportions, no extra limbs, no face distortion, no jitter."
+  }
+]
